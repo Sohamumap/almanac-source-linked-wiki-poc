@@ -1,0 +1,9 @@
+{"contacts": [
+  {"name": "Priya Raman", "emails": ["priya@example.com"], "phones": ["+1 415 555 0101"], "slack": ["U01PRIYA"]},
+  {"name": "Dev Kapoor", "emails": ["dev.k@example.org"], "phones": ["(212) 555-0199"]}],
+ "messages": [
+  {"id": "wa:1042", "from": "phone:4155550101", "date": "2026-03-02", "text": "Hey! I live in Austin now, finally settled."},
+  {"id": "gmail:7a1f", "from": "email:priya@example.com", "date": "2026-06-11", "text": "Quick update: I joined Northwind last month."},
+  {"id": "slack:C1/88", "from": "slack:U01PRIYA", "date": "2026-11-20", "text": "fyi I moved to Denver for the new role"},
+  {"id": "gmail:9c3e", "from": "email:dev.k@example.org", "date": "2026-05-01", "text": "My birthday is July 14, come to the party"},
+  {"id": "wa:2210", "from": "phone:2125550199", "date": "2026-09-09", "text": "I work at Contoso these days"}]}
